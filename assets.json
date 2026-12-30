@@ -5,12 +5,10 @@
   "intro": "Thoughtful Unity tools, effects, and audio made to clear busywork out of your way and leave more room for the fun part: making games.",
   "publisherUrl": "https://assetstore.unity.com/publishers/44881",
   "supportEmail": "norecx.customer@gmail.com",
-  "youtubeUrl": "https://www.youtube.com/channel/UCNRZ2fL6qdZ4Xq6gJetqiIw",
-  "discordUrl": "https://discord.com/invite/nTn9GxhWAn",
   "products": [
     {
       "title": "Fast Sky 2",
-      "subtitle": "",
+      "subtitle": "Performant Sky, Clouds, Rays & Fog Renderer",
       "category": "Tools",
       "description": "A flexible sky and atmosphere renderer for realistic and stylized worlds.",
       "price": "$30.00",
@@ -61,7 +59,7 @@
     },
     {
       "title": "Trap Music Pack 1",
-      "subtitle": "",
+      "subtitle": "Original music for your next project",
       "category": "Audio",
       "description": "A collection of energetic trap tracks, cleared for commercial use.",
       "price": "Free",
