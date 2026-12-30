@@ -1,0 +1,66 @@
+{
+  "brand": "Norex Studios",
+  "eyebrow": "Tools for people who make worlds",
+  "headline": "Build it better.",
+  "intro": "Thoughtful Unity tools, effects, and audio made to clear busywork out of your way and leave more room for the fun part: making games.",
+  "publisherUrl": "https://assetstore.unity.com/publishers/44881",
+  "supportEmail": "norecx.customer@gmail.com",
+  "products": [
+    {
+      "title": "Fast Sky 2",
+      "subtitle": "Performant Sky, Clouds, Rays & Fog Renderer",
+      "category": "Tools",
+      "description": "A flexible sky and atmosphere renderer for realistic and stylized worlds.",
+      "price": "$30.00",
+      "originalPrice": "",
+      "discount": 0,
+      "rating": "5.0",
+      "ratingCount": 6,
+      "badge": "Bestseller",
+      "art": "sky",
+      "url": "https://assetstore.unity.com/packages/package/178660"
+    },
+    {
+      "title": "Fast Sky",
+      "subtitle": "Dynamic Sky Shader",
+      "category": "VFX",
+      "description": "Create expressive skies with a dynamic shader built for real-time scenes.",
+      "price": "$9.99",
+      "originalPrice": "",
+      "discount": 0,
+      "rating": "5.0",
+      "ratingCount": 4,
+      "badge": "",
+      "art": "clouds",
+      "url": "https://assetstore.unity.com/packages/package/155281"
+    },
+    {
+      "title": "Toonify",
+      "subtitle": "20+ Post Processing Effects · All Render Pipelines",
+      "category": "VFX",
+      "description": "A collection of stylized, optical, and general-purpose post-processing effects.",
+      "price": "$18.00",
+      "originalPrice": "$36.00",
+      "discount": 50,
+      "rating": "",
+      "ratingCount": 0,
+      "badge": "New release",
+      "art": "toon",
+      "url": "https://assetstore.unity.com/packages/package/235544"
+    },
+    {
+      "title": "Trap Music Pack 1",
+      "subtitle": "Original music for your next project",
+      "category": "Audio",
+      "description": "A collection of energetic trap tracks, cleared for commercial use.",
+      "price": "Free",
+      "originalPrice": "",
+      "discount": 0,
+      "rating": "",
+      "ratingCount": 0,
+      "badge": "Free",
+      "art": "audio",
+      "url": "https://assetstore.unity.com/packages/package/261965"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10110f">
+    <meta name="description" content="Thoughtful Unity tools, effects, and audio from Norex Studios.">
+    <title>Norex Studios — Build it better</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Norex Studios home">
+        <span class="brand-mark" aria-hidden="true">N<span>/</span></span>
+        <span data-brand>Norex Studios</span>
+      </a>
+      <nav class="header-nav" aria-label="Main navigation">
+        <a href="#products">The collection</a>
+        <a class="nav-cta" data-publisher href="https://assetstore.unity.com/publishers/44881" target="_blank" rel="noopener noreferrer">
+          Unity Asset Store <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="live-dot"></span><span data-eyebrow>Tools for people who make worlds</span></p>
+          <h1><span data-headline>Build it better.</span><span class="accent"> Make it yours.</span></h1>
+          <p class="hero-intro" data-intro></p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#products">Explore the collection <span aria-hidden="true">↓</span></a>
+            <a class="text-link" data-publisher href="https://assetstore.unity.com/publishers/44881" target="_blank" rel="noopener noreferrer">Visit our publisher page <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note"><span class="note-line"></span> MADE FOR YOUR NEXT BIG IDEA</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="planet"></div>
+          <div class="planet-ring"></div>
+          <span class="art-label label-top">UNITY / ASSETS</span>
+          <span class="art-label label-bottom">TOOLS · VFX · AUDIO</span>
+          <span class="art-cross cross-one">+</span>
+          <span class="art-cross cross-two">+</span>
+        </div>
+        <div class="hero-index"><span>01</span> / INDEPENDENT ASSET STUDIO</div>
+      </section>
+
+      <section class="collection section-wrap" id="products">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow section-kicker">THE TOOLBOX</p>
+            <h2>Good things for<br><span class="muted">making great games.</span></h2>
+          </div>
+          <p class="section-description">Less friction in your workflow. More time spent bringing your ideas to life.</p>
+        </div>
+
+        <div class="collection-controls">
+          <div class="filters" role="group" aria-label="Filter products by category">
+            <button class="filter-button is-active" type="button" data-filter="All" aria-pressed="true">All assets</button>
+            <button class="filter-button" type="button" data-filter="Tools" aria-pressed="false">Tools</button>
+            <button class="filter-button" type="button" data-filter="VFX" aria-pressed="false">VFX</button>
+            <button class="filter-button" type="button" data-filter="Audio" aria-pressed="false">Audio</button>
+          </div>
+          <label class="search-box">
+            <span class="visually-hidden">Search assets</span>
+            <span aria-hidden="true">⌕</span>
+            <input id="asset-search" type="search" placeholder="Find an asset" autocomplete="off">
+          </label>
+        </div>
+
+        <p id="results-count" class="results-count" aria-live="polite"></p>
+        <div class="product-grid" id="product-grid"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span aria-hidden="true">◎</span>
+          <p>No assets match that search. Try another name or category.</p>
+        </div>
+      </section>
+
+      <section class="closing-cta">
+        <div class="closing-mark" aria-hidden="true">N<span>/</span></div>
+        <div>
+          <p class="eyebrow">MORE WHERE THAT CAME FROM</p>
+          <h2>Your next favorite<br>tool is over there.</h2>
+        </div>
+        <a class="button button-light" data-publisher href="https://assetstore.unity.com/publishers/44881" target="_blank" rel="noopener noreferrer">
+          Browse every asset <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#" aria-label="Norex Studios home">
+        <span class="brand-mark" aria-hidden="true">N<span>/</span></span>
+        <span data-brand>Norex Studios</span>
+      </a>
+      <p>Made for developers. Built with care.</p>
+      <a data-support href="mailto:norecx.customer@gmail.com">Contact support <span aria-hidden="true">↗</span></a>
+      <span class="copyright">© <span id="year"></span> <span data-brand>Norex Studios</span></span>
+    </footer>
+    <noscript>This site needs JavaScript enabled to load its asset catalog.</noscript>
+  </body>
+</html>
