@@ -14,11 +14,14 @@
       "price": "$30.00",
       "originalPrice": "",
       "discount": 0,
-      "rating": "5.0",
+      "rating": "5",
       "ratingCount": 6,
       "badge": "Bestseller",
       "art": "sky",
-      "url": "https://assetstore.unity.com/packages/package/178660"
+      "url": "https://assetstore.unity.com/packages/package/178660",
+      "assetId": "178660",
+      "storeTitle": "Fast Sky 2 - Performant Sky, Clouds, Rays & Fog Renderer | Realistic & Stylized",
+      "image": "https://assetstorev1-prd-cdn.unity3d.com/key-image/786dcccc-2cc9-4d1f-becb-50cd6a52b7fc.jpg"
     },
     {
       "title": "Fast Sky",
@@ -28,11 +31,14 @@
       "price": "$9.99",
       "originalPrice": "",
       "discount": 0,
-      "rating": "5.0",
+      "rating": "5",
       "ratingCount": 4,
       "badge": "",
       "art": "clouds",
-      "url": "https://assetstore.unity.com/packages/package/155281"
+      "url": "https://assetstore.unity.com/packages/package/155281",
+      "assetId": "155281",
+      "storeTitle": "Fast Sky - Dynamic Sky Shader | Realistic & Stylized",
+      "image": "https://assetstorev1-prd-cdn.unity3d.com/key-image/3e491111-fa68-465d-9e44-f31e98f1ad40.jpg"
     },
     {
       "title": "Toonify",
@@ -46,7 +52,10 @@
       "ratingCount": 0,
       "badge": "New release",
       "art": "toon",
-      "url": "https://assetstore.unity.com/packages/package/235544"
+      "url": "https://assetstore.unity.com/packages/package/235544",
+      "assetId": "235544",
+      "storeTitle": "Toonify - 20+ Post Processing Effects [Stylized | Optical | Generic] All RPs",
+      "image": "https://assetstorev1-prd-cdn.unity3d.com/key-image/54af308a-a6c4-4b85-922a-ab640f5a63df.jpg"
     },
     {
       "title": "Trap Music Pack 1",
@@ -60,7 +69,10 @@
       "ratingCount": 0,
       "badge": "Free",
       "art": "audio",
-      "url": "https://assetstore.unity.com/packages/package/261965"
+      "url": "https://assetstore.unity.com/packages/package/261965",
+      "assetId": "261965",
+      "storeTitle": "Trap Music Pack 1",
+      "image": "https://assetstorev1-prd-cdn.unity3d.com/key-image/2d353d61-ac34-4f6c-a5a9-5cd2eb21b697.jpg"
     }
   ]
 }

@@ -2,12 +2,30 @@
 
 This is a small, dependency-free static site. The product list and editable site copy live in [`assets.json`](./assets.json); the page layout and styling are separate.
 
-## Add or update an asset
+## Sync from the Unity Asset Store
 
-Add an object to the `products` array in `assets.json`:
+Run this from the project folder whenever you want to refresh the catalog:
+
+```powershell
+python update_assets.py
+```
+
+To preview how many assets will be added or refreshed without changing the JSON:
+
+```powershell
+python update_assets.py --dry-run
+```
+
+The updater reads the publisher ID from `publisherUrl` in `assets.json` and fetches public listing metadata from Unity: title, category, price, sale/discount, rating, thumbnail, and asset link. It updates matching entries by `assetId`, adds newly listed assets, preserves custom descriptions/art and any unmatched entries, and writes the file atomically. It does not delete assets that disappear from the publisher listing.
+
+## Customize an asset
+
+Add or edit an object in the `products` array in `assets.json`. The updater fills in listing fields; `description` and `art` are yours to customize:
 
 ```json
 {
+  "assetId": "123456",
+  "storeTitle": "My Unity Asset - A short descriptor",
   "title": "My Unity Asset",
   "subtitle": "A short descriptor",
   "category": "Tools",
@@ -19,11 +37,12 @@ Add an object to the `products` array in `assets.json`:
   "ratingCount": 0,
   "badge": "",
   "art": "sky",
+  "image": "",
   "url": "https://assetstore.unity.com/packages/..."
 }
 ```
 
-Supported categories are `Tools`, `VFX`, and `Audio`. The `art` value selects a built-in cover treatment: `sky`, `clouds`, `toon`, or `audio`. Set `discount` to a percentage from 1 to 100 and `originalPrice` to show a sale indicator and crossed-out regular price; use `discount: 0` when the asset is not on sale. `price` should be the current sale price when a discount is active. Prices, ratings, and badges are plain text, so they can be kept current without changing the page code.
+The category filters are generated from the catalog. The `art` value selects a built-in cover treatment: `sky`, `clouds`, `toon`, or `audio`. When Unity reports a sale, `discount` is the percent off, `originalPrice` is the regular price, and `price` is the current price. The updater obtains thumbnails from Unity's CDN; existing descriptions and art choices remain unchanged.
 
 ## Run locally
 
@@ -34,3 +53,9 @@ python -m http.server 8000
 ```
 
 Then open <http://localhost:8000>. The folder can also be deployed to any static web host.
+
+## Run the updater tests
+
+```powershell
+python -m unittest discover -s tests
+```

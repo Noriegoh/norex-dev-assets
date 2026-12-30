@@ -2,15 +2,37 @@ const productGrid = document.querySelector("#product-grid");
 const searchInput = document.querySelector("#asset-search");
 const resultCount = document.querySelector("#results-count");
 const emptyState = document.querySelector("#empty-state");
-const filterButtons = [...document.querySelectorAll(".filter-button")];
+const filterContainer = document.querySelector(".filters");
 
 let products = [];
+let filterButtons = [];
 let selectedCategory = "All";
 
 function setText(selector, value) {
   document.querySelectorAll(selector).forEach((element) => {
     element.textContent = value;
   });
+}
+
+function renderFilters() {
+  const categories = [...new Set(products.map((product) => product.category).filter(Boolean))].sort();
+  const filters = [["All", "All assets"], ...categories.map((category) => [category, category])];
+  filterButtons = filters.map(([category, label]) => {
+    const button = document.createElement("button");
+    button.className = "filter-button";
+    button.type = "button";
+    button.dataset.filter = category;
+    button.textContent = label;
+    button.setAttribute("aria-pressed", String(category === selectedCategory));
+    button.classList.toggle("is-active", category === selectedCategory);
+    button.addEventListener("click", () => {
+      selectedCategory = category;
+      renderFilters();
+      renderProducts();
+    });
+    return button;
+  });
+  filterContainer.replaceChildren(...filterButtons);
 }
 
 function createProductCard(product) {
@@ -20,6 +42,13 @@ function createProductCard(product) {
   const art = document.createElement("div");
   art.className = `product-art art-${product.art || "sky"}`;
   art.setAttribute("aria-hidden", "true");
+  if (product.image) {
+    const image = document.createElement("img");
+    image.src = product.image;
+    image.alt = "";
+    image.loading = "lazy";
+    art.append(image);
+  }
 
   const symbol = document.createElement("span");
   symbol.className = "art-symbol";
@@ -122,6 +151,7 @@ async function loadCatalog() {
   }
 
   products = catalog.products;
+  renderFilters();
   setText("[data-brand]", catalog.brand || "Norex Studios");
   setText("[data-eyebrow]", catalog.eyebrow || "");
   setText("[data-headline]", catalog.headline || "");
@@ -135,18 +165,6 @@ async function loadCatalog() {
   document.querySelector("#year").textContent = new Date().getFullYear();
   renderProducts();
 }
-
-filterButtons.forEach((button) => {
-  button.addEventListener("click", () => {
-    selectedCategory = button.dataset.filter;
-    filterButtons.forEach((filter) => {
-      const isActive = filter === button;
-      filter.classList.toggle("is-active", isActive);
-      filter.setAttribute("aria-pressed", String(isActive));
-    });
-    renderProducts();
-  });
-});
 
 searchInput.addEventListener("input", renderProducts);
 loadCatalog().catch((error) => {
