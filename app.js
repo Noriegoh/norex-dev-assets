@@ -122,7 +122,11 @@ function createProductCard(product) {
   link.setAttribute("aria-label", `View ${product.title} on the Unity Asset Store`);
 
   bottom.append(priceGroup, link);
-  info.append(category, title, subtitle, description, bottom);
+  info.append(category, title);
+  if (product.subtitle && product.subtitle.trim()) {
+    info.append(subtitle);
+  }
+  info.append(description, bottom);
   card.append(art, info);
   return card;
 }
@@ -159,6 +163,8 @@ async function loadCatalog() {
   document.querySelectorAll("[data-publisher]").forEach((link) => {
     link.href = catalog.publisherUrl;
   });
+  document.querySelector("[data-youtube]").href = catalog.youtubeUrl;
+  document.querySelector("[data-discord]").href = catalog.discordUrl;
   const supportLink = document.querySelector("[data-support]");
   supportLink.href = `mailto:${catalog.supportEmail}`;
   supportLink.firstChild.textContent = "Contact support ";

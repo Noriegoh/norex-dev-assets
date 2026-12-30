@@ -44,6 +44,8 @@ Add or edit an object in the `products` array in `assets.json`. The updater fill
 
 The category filters are generated from the catalog. The `art` value selects a built-in cover treatment: `sky`, `clouds`, `toon`, or `audio`. When Unity reports a sale, `discount` is the percent off, `originalPrice` is the regular price, and `price` is the current price. The updater obtains thumbnails from Unity's CDN; existing descriptions and art choices remain unchanged.
 
+Leave an asset's `subtitle` empty to hide it. The publisher, support email, YouTube, and Discord links are configured at the top of `assets.json`.
+
 ## Run locally
 
 Because the page loads `assets.json`, serve the folder over HTTP rather than opening `index.html` directly. For example, with Python installed:
